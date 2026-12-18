@@ -17,7 +17,7 @@
 
 </div>
 
-![หน้าจอ NTAPI — เลือกโมเดลจากหลายค่ายในหน้าต่างเดียว](screens/app.png)
+![หน้าจอ NTAPI — แชท เลือกโมเดลจากหลายค่าย และเลือกโฟลเดอร์งาน](screens/app.png)
 
 ---
 
@@ -40,7 +40,8 @@
 | 🧩 | **หลายค่าย หลายโมเดล** | สลับผู้ให้บริการ/โมเดลได้ทันที มีตัวกรอง "เฉพาะฟรี" และรายการโปรด |
 | 💬 | **ลงมือทำจริงในโปรเจกต์** | อ่าน/เขียนไฟล์ ค้นหา รันคำสั่ง แล้วเล่าให้ดูทีละขั้น |
 | 🗂️ | **แชทแยกตามโฟลเดอร์งาน** | ประวัติแยกตามโปรเจกต์ ค้นหา เปลี่ยนชื่อ ปักหมุด และใส่สีได้ |
-| 🌐 | **สั่งงานใน Chrome ของคุณ** | AI อ่านและกดใช้งานในแท็บที่คุณส่งมอบให้ได้ (ผ่านส่วนขยายที่ติดตั้งคู่กัน) |
+| 🌐 | **เบราว์เซอร์ในตัว** | มีแถบที่อยู่และปุ่มย้อนกลับในโปรแกรม ให้ AI เปิดและอ่านเว็บได้ หรือเลือกใช้ส่วนขยายใน Chrome/Vivaldi ที่คุณล็อกอินไว้ |
+| 👥 | **หลายผู้ใช้ในเครื่องเดียว** | แต่ละคนมีแชท คีย์ และการล็อกอินแยกกัน สลับคนด้วยการล็อกหน้าจอ |
 | 🧠 | **เลือก "ระดับความคิด" ได้** | เปิด/ปิดการคิดก่อนตอบ และปรับความละเอียดได้ตามงาน |
 | 🖼️ | **แนบรูปและไฟล์ได้** | ลากวาง แปะ หรือเลือกไฟล์ — เปิดดูรูปในโปรแกรมได้ด้วย |
 | ⏳ | **คิวข้อความ** | พิมพ์ต่อระหว่าง AI ทำงาน: Enter = แทรกเข้าเทิร์นนี้, Ctrl+Enter = ต่อคิว (แก้ไข/สลับลำดับได้) |
@@ -51,6 +52,23 @@
 | 🌏 | **สองภาษาเต็มรูปแบบ** | หน้าจอและคำอธิบายไทย/อังกฤษ สลับได้ทันที |
 | 🔔 | **แจ้งเตือนเมื่อเสร็จ** | เสียงและ toast มุมขวาล่าง ไม่รบกวนขณะใช้งาน |
 | ⬆️ | **อัปเดตอัตโนมัติ** | ตรวจ/ดาวน์โหลด/ติดตั้งได้จากในโปรแกรม |
+
+## 🆕 ใหม่ล่าสุด (เวอร์ชัน 0.9.36)
+
+- **เบราว์เซอร์ในตัวพร้อมแถบที่อยู่** — พิมพ์ที่อยู่หรือคำค้นหาได้จากในโปรแกรม และเลือกได้ว่าจะให้ AI ใช้เบราว์เซอร์ในตัวหรือส่วนขยายบน Chrome/Vivaldi
+- **ดึงแชทกลับมาได้เมื่อเลือกโฟลเดอร์งาน** — ถ้าโฟลเดอร์นั้นเคยมีแชทที่บันทึกไว้ โปรแกรมจะดึงประวัติกลับมาให้ แม้จะเปลี่ยนผู้ใช้หรือติดตั้งใหม่
+- **ลบโปรไฟล์ได้ในตั้งค่า** — ลบโปรไฟล์ที่ล็อกอินอยู่ได้จาก ตั้งค่า → ผู้ใช้และการล็อก
+- **FreePi แยกตามผู้ใช้** — การล็อกอิน FreePi ของแต่ละคนแยกจากกัน
+
+รายละเอียดทุกรุ่นอยู่ที่หน้า [Releases](https://github.com/Cheumklang/NTAPI-releases/releases)
+
+## 👥 ผู้ใช้หลายคนในเครื่องเดียว
+
+แต่ละคนมีโปรไฟล์ของตัวเอง ตั้งรหัสผ่านได้ และสลับคนด้วยปุ่ม **ล็อกหน้าจอ / เปลี่ยนผู้ใช้**
+ในหน้า **ตั้งค่า → ผู้ใช้และการล็อก** มีปุ่ม **ลบโปรไฟล์** สำหรับลบโปรไฟล์ที่ล็อกอินอยู่
+ถ้าโปรไฟล์มีรหัสผ่านต้องใส่รหัสก่อน — ข้อมูลในโปรไฟล์นั้นจะหายถาวร
+
+![ตั้งค่า > ผู้ใช้และการล็อก](screens/settings-users.png)
 
 ## 🔌 ผู้ให้บริการที่รองรับ
 
@@ -65,11 +83,14 @@
 | **DeepSeek** | https://platform.deepseek.com | เสียเงินตามโทเคน (เติมเครดิต) |
 | **Claude** | https://platform.claude.com | เสียเงินตามโทเคน (เติมเครดิต) |
 | **Gemini** | https://aistudio.google.com | มีโควตาฟรี + เสียเงินตามโทเคน |
+| **ChatGPT (OpenAI)** | https://platform.openai.com | เสียเงินตามโทเคน (เติมเครดิต) |
+| **Grok (xAI)** | https://console.x.ai | เสียเงินตามโทเคน (เติมเครดิต) |
 | **Mistral** | https://console.mistral.ai | มีโควตาฟรี + แพ็กเครดิต |
 | **Pollinations** | https://pollinations.ai | ฟรี (จำกัดอัตราการเรียก) |
 | **OpenRouter** | https://openrouter.ai | มีโมเดลฟรี + รวมหลายค่ายไว้ที่เดียว |
 | **z.ai** | https://z.ai | มีโมเดลฟรี + แพ็กเครดิต |
 | **Kilo** | https://app.kilo.ai | เครดิตฟรีให้เริ่ม + เติมได้ |
+| **TokenRouter** | api.tokenrouter.com | ดูค่าใช้จ่ายที่ผู้ให้บริการ |
 | **Cloudflare** | https://dash.cloudflare.com | Workers AI มีโควตาฟรีรายวัน |
 
 > เพิ่มคีย์ของค่ายไหนใน **ตั้งค่า** แล้วโมเดลของค่ายนั้นจะขึ้นในรายการเอง
@@ -86,8 +107,12 @@
 1. ไปที่แท็บ **[Releases](https://github.com/Cheumklang/NTAPI-releases/releases)** แล้วเลือกเวอร์ชันล่าสุด
 2. ดาวน์โหลดไฟล์ **`NTAPI-Setup-x.y.z.exe`** (Windows 10/11 64-bit)
 3. เปิดไฟล์ที่ดาวน์โหลด แล้วทำตามขั้นตอนติดตั้ง
-4. เปิดโปรแกรม → **ตั้งค่า** → เลือกผู้ให้บริการ → ใส่ API key ของคุณ
-5. จากนั้นเลือกโมเดลที่มุมขวาบนของหน้าต่าง แล้วเริ่มแชทได้เลย
+4. เปิดโปรแกรม อ่านข้อกำหนดการใช้งานและประกาศความเป็นส่วนตัวในหน้าแรก แล้วกดเริ่มใช้งาน
+5. ไปที่ **ตั้งค่า** → เลือกผู้ให้บริการ → ใส่ API key ของคุณ
+6. จากนั้นเลือกโมเดลที่มุมขวาบนของหน้าต่าง แล้วเริ่มแชทได้เลย
+
+> [!NOTE]
+> หน้า Releases เก็บเฉพาะรุ่นล่าสุด ถ้าติดตั้งรุ่นเก่าอยู่ ให้อัปเดตจากในโปรแกรมได้เลย
 
 > [!WARNING]
 > ไฟล์ติดตั้งยังไม่ได้ลงชื่อดิจิทัล (code signing) Windows อาจขึ้นหน้าต่าง SmartScreen
@@ -118,13 +143,15 @@ AI ทำงานอย่างไร
 
 ## 🧠 ข้อมูลของคุณอยู่ที่ไหน
 
-- **ประวัติแชท การตั้งค่า และคีย์ API อยู่ในเครื่องคุณเท่านั้น** (`C:\NTAPI`)
+- **ประวัติแชท การตั้งค่า และคีย์ API อยู่ในเครื่องคุณเท่านั้น** (`C:\NTAPI`) แยกตามผู้ใช้แต่ละคน
+- **สำเนาประวัติแชท** ถูกเก็บไว้ในโฟลเดอร์งานที่คุณเลือก (โฟลเดอร์ `.ntapi-history` ภายในโฟลเดอร์ `chat-…`) เพื่อให้ดึงแชทกลับมาได้ ถ้าโฟลเดอร์นั้นซิงก์กับ OneDrive หรือ Google Drive สำเนาจะถูกซิงก์ไปด้วย
 - คีย์ API ถูกเข้ารหัสด้วย Windows DPAPI — โปรแกรมแสดงเพียง 4 ตัวท้าย
 - **ไม่มีการส่งเนื้อหาแชทกลับมาที่ผู้พัฒนา** ไม่มี analytics ไม่มี SDK โฆษณา
 - คำขอของคุณส่งตรงไปยังบริษัท AI ที่คุณเลือก ด้วยคีย์ของคุณเอง
-- สิ่งเดียวที่ส่งออกอัตโนมัติคือ "รหัสสุ่ม" เพื่อนับจำนวนคนออนไลน์ และอัตราแลกเปลี่ยน USD→THB (ดูรายละเอียดใน [PRIVACY.md](PRIVACY.md))
+- การเชื่อมต่ออัตโนมัติอื่นมีเพียง รหัสสุ่มเพื่อนับจำนวนคนออนไลน์ การเช็กอัปเดตและสื่อผู้สนับสนุนจาก GitHub/jsDelivr และอัตราแลกเปลี่ยน USD→THB (รายละเอียดใน [PRIVACY.md](PRIVACY.md))
 
-**ลบข้อมูลทั้งหมด:** ถอนการติดตั้ง → ลบโฟลเดอร์ `C:\NTAPI` และ `%APPDATA%\NTAPI`
+**ลบข้อมูลทั้งหมด:** ถอนการติดตั้ง → ลบโฟลเดอร์ `C:\NTAPI` และ `%APPDATA%\NTAPI` และลบโฟลเดอร์ `.ntapi-history` ในโฟลเดอร์งานที่เคยเลือก
+**ลบโปรไฟล์เดียว:** ตั้งค่า → ผู้ใช้และการล็อก → ลบโปรไฟล์ (สำเนาในโฟลเดอร์งานต้องลบเอง)
 
 ## ❓ คำถามที่พบบ่อย
 
@@ -139,6 +166,10 @@ AI ทำงานอย่างไร
 **ทำไม AI ตอบช้า / ใช้ไม่ได้บางช่วง?**
 โควตาฟรีของแต่ละค่ายจำกัดและอาจเต็ม บางบริการล่มหรือเปลี่ยนเงื่อนไขได้ตลอด
 ลองสลับโมเดลหรือรอรอบโควตาถัดไป
+
+**AI เปิดเว็บหรือกดปุ่มในเว็บได้ไหม?**
+ได้ ผ่านเบราว์เซอร์ในตัวของโปรแกรม หรือส่วนขยายบน Chrome/Vivaldi ที่คุณติดตั้งเอง
+ควรดูหน้าจอและตรวจผลลัพธ์ทุกครั้ง โดยเฉพาะงานที่เกี่ยวกับการชำระเงินหรือการแก้ไขข้อมูลสำคัญ
 
 **ใช้กับงานจริงได้ไหม?**
 ได้ แต่ AI ยังตอบผิดได้ ควรตรวจสอบโค้ดและข้อมูลทุกครั้งก่อนนำไปใช้ และสำรองข้อมูลไว้
@@ -173,6 +204,7 @@ repo นี้เก็บ **ไฟล์ติดตั้งที่ build �
 
 - 🔒 โค้ดต้นฉบับอยู่ที่ repo ส่วนตัว `Cheumklang/NTAPI`
 - 📁 repo นี้เก็บเฉพาะ `NTAPI-Setup-*.exe`, `.blockmap`, `latest.yml` และเอกสารสิทธิ์
+- 📌 หน้า Releases เก็บเฉพาะรุ่นล่าสุด
 - 🔄 โปรแกรมอ่าน `latest.yml` เพื่อตรวจหาอัปเดตและติดตั้งให้เอง
 
 **ลิขสิทธิ์:** โปรแกรมเป็นลิขสิทธิ์ของผู้พัฒนา (all rights reserved) — ดู [LICENSE](LICENSE)
@@ -184,21 +216,22 @@ repo นี้เก็บ **ไฟล์ติดตั้งที่ build �
 
 **NTAPI** is a free Windows desktop app that puts several AI providers in one
 window. You bring **your own API key** for each provider (many offer a free
-daily/weekly quota); NTAPI turns the raw API/terminal workflow into a normal
-desktop UI for beginners.
+daily/weekly quota).
 
-It also acts as an agent: it reads project files, writes code, runs commands and
-shows each step. It can drive the Chrome tab you hand over (companion
-extension), attach images, queue messages mid-turn, ask before running commands,
-and speak Thai or English. Updates install from inside the app.
+It also works as an agent: it reads project files, writes code, runs commands and
+shows each step. It has a built-in browser with an address bar, or it can drive
+your Chrome/Vivaldi tab through an extension. It attaches images, queues messages
+mid-turn, asks before running commands, lets several people on one computer keep
+separate profiles, and speaks Thai or English. Updates install from inside the app.
 
 **Providers:** FreePi, Coarena, Zro, NVIDIA build, Token Harbor, LLM7.io,
-DeepSeek, Claude (Anthropic), Gemini (Google), Mistral, Pollinations, OpenRouter,
-z.ai, Kilo and Cloudflare — each with its own key.
+DeepSeek, Claude (Anthropic), Gemini (Google), ChatGPT (OpenAI), Grok (xAI),
+Mistral, Pollinations, OpenRouter, z.ai, Kilo, TokenRouter and Cloudflare —
+each with its own key.
 
 **Install:** open [Releases](https://github.com/Cheumklang/NTAPI-releases/releases),
 download `NTAPI-Setup-x.y.z.exe` (Windows 10/11 64-bit), run it, then go to
-**Settings** to add a provider key and pick a model.
+**Settings** to add a provider key and pick a model. Only the latest release is kept.
 
 > [!WARNING]
 > The installer is unsigned, so Windows SmartScreen may ask you to confirm —
@@ -206,9 +239,11 @@ download `NTAPI-Setup-x.y.z.exe` (Windows 10/11 64-bit), run it, then go to
 > compare the SHA256 listed on the release page.
 
 **Privacy:** chat history, settings and API keys stay on your machine
-(`C:\NTAPI`, keys encrypted with Windows DPAPI). The only automatic outbound
-calls are an anonymous per-launch id used to count online users and a USD→THB
-exchange rate. No analytics, no ad SDKs. See [PRIVACY.md](PRIVACY.md) and
+(`C:\NTAPI`, keys encrypted with Windows DPAPI). Copies of chat history are also
+kept in the project folder you pick (`.ntapi-history`) so they can be recovered.
+Automatic outbound connections are: an anonymous per-launch id used to count
+online users, update checks and sponsor media from GitHub/jsDelivr, and a
+USD→THB exchange rate. No analytics, no ad SDKs. See [PRIVACY.md](PRIVACY.md) and
 [TERMS.md](TERMS.md).
 
 **Not affiliated** with, endorsed by, or sponsored by any AI provider.
